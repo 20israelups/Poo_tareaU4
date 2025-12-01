@@ -1,0 +1,31 @@
+# Tarea 1 Unidad N4: Sistema de Gestión de Contenidos Audiovisuales (POO)
+
+Este proyecto implementa un sistema para gestionar películas, series y documentales aplicando **Buenas Prácticas**, **SOLID** y el patrón **MVC**.
+
+
+El sistema permite:
+Cargar y guardar datos automáticamente en archivos CSV (Persistencia).
+Gestionar atributos específicos como "Estudio" (Películas), "Temporadas" (Series) y "Temas" (Documentales).
+Diferenciar tipos de contenido mediante polimorfismo.
+
+    Cómo ejecutar el proyecto
+1.  Clonar este repositorio o descargar el código.
+2.  Importar en **Eclipse IDE** como proyecto Java existente.
+3.  Asegurarse de tener configurado **JUnit 4** o **5** en el Build Path.
+4.  Ejecutar la clase principal: `src/poo/PruebaAudioVisual.java`.
+
+    Pruebas Unitarias
+El proyecto incluye pruebas automatizadas para verificar la lógica.
+ Ubicación: Carpeta `test/pruebas`.
+*Ejecución: Clic derecho en `ContenidoAudiovisualTest.java` -> **Run As** -> **JUnit Test**.
+
+  Tecnologías y Patrones
+Lenguaje:** Java (JDK 8+)
+Patrón:** MVC (Modelo - Vista - Controlador)
+Principios:** SOLID (SRP, OCP, DIP)
+Persistencia:** Archivos de texto (.csv)
+
+   ESTUDIANTE
+Nombre: israel paucar
+Materia: Programación Orientada a Objetos
+Universidad Politécnica Salesiana**
